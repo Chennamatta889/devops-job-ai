@@ -1,44 +1,44 @@
 {
-  "generated_at_utc": "2026-11-29T07:19:47.017142+00:00",
+  "generated_at_utc": "2026-11-29T20:27:59.367478+00:00",
   "note": "Observed status only. Human verification may still appear later or vary by session/IP.",
   "counts": {
-    "verification_detected": 227,
-    "no_verification_detected": 61,
+    "verification_detected": 225,
+    "no_verification_detected": 59,
     "unknown": 1
   },
   "jobs": {
     "8aac806c535b7b7b": {
       "job_id": "8aac806c535b7b7b",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242480007",
-      "checked_at_utc": "2026-11-27T08:21:03.717691+00:00",
+      "checked_at_utc": "2026-11-29T20:27:47.519996+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "39539a705bfa4783": {
       "job_id": "39539a705bfa4783",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5173177007",
-      "checked_at_utc": "2026-11-27T08:21:04.226822+00:00",
+      "checked_at_utc": "2026-11-29T20:27:48.180394+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "cd558cb120127686": {
       "job_id": "cd558cb120127686",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5224804007",
-      "checked_at_utc": "2026-11-27T08:21:05.207524+00:00",
+      "checked_at_utc": "2026-11-29T20:27:49.820592+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "a04e5ba28af25b19": {
       "job_id": "a04e5ba28af25b19",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5177393007",
-      "checked_at_utc": "2026-11-27T08:21:06.058981+00:00",
+      "checked_at_utc": "2026-11-29T20:27:50.010842+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "838cdb795c7776d4": {
       "job_id": "838cdb795c7776d4",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5253927007",
-      "checked_at_utc": "2026-11-27T21:12:01.570651+00:00",
+      "checked_at_utc": "2026-11-29T20:27:57.233023+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
@@ -102,34 +102,6 @@
       "job_id": "562e1c4791a1a402",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5081527007",
       "checked_at_utc": "2026-11-27T21:12:06.041420+00:00",
-      "status": "verification_detected",
-      "reason": "visible_challenge"
-    },
-    "04cfdfa9bc264b95": {
-      "job_id": "04cfdfa9bc264b95",
-      "url": "https://jobs.lever.co/brillio-2/4c88f951-cea1-4659-aa09-1b6761019726",
-      "checked_at_utc": "2026-11-27T21:12:06.358548+00:00",
-      "status": "no_verification_detected",
-      "reason": "application_form_visible"
-    },
-    "69f307b4b66ae997": {
-      "job_id": "69f307b4b66ae997",
-      "url": "https://jobs.ashbyhq.com/plane/0076054c-1df5-4f73-88b0-2af635e20f51/application",
-      "checked_at_utc": "2026-11-27T21:12:08.683086+00:00",
-      "status": "no_verification_detected",
-      "reason": "application_form_visible"
-    },
-    "d0d776f0950f1fb5": {
-      "job_id": "d0d776f0950f1fb5",
-      "url": "https://job-boards.greenhouse.io/deepintent/jobs/5688687004",
-      "checked_at_utc": "2026-11-27T21:12:08.874537+00:00",
-      "status": "verification_detected",
-      "reason": "visible_challenge"
-    },
-    "ee709bf27629d886": {
-      "job_id": "ee709bf27629d886",
-      "url": "https://job-boards.greenhouse.io/deepintent/jobs/5636891004",
-      "checked_at_utc": "2026-11-27T21:12:09.043655+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
@@ -1354,231 +1326,231 @@
     "d5966ecd4d093ac3": {
       "job_id": "d5966ecd4d093ac3",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5287171007",
-      "checked_at_utc": "2026-11-27T08:20:38.060483+00:00",
+      "checked_at_utc": "2026-11-29T20:27:24.111639+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "c4b757131cee5c75": {
       "job_id": "c4b757131cee5c75",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5278559007",
-      "checked_at_utc": "2026-11-27T08:20:38.079527+00:00",
+      "checked_at_utc": "2026-11-29T20:27:24.116405+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "91b2f5634813b57b": {
       "job_id": "91b2f5634813b57b",
       "url": "https://job-boards.greenhouse.io/conviva/jobs/8099105003",
-      "checked_at_utc": "2026-11-27T08:20:38.238794+00:00",
+      "checked_at_utc": "2026-11-29T20:27:24.117794+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "b7e223ef0ae0f5f3": {
       "job_id": "b7e223ef0ae0f5f3",
       "url": "https://job-boards.greenhouse.io/conviva/jobs/8009079003",
-      "checked_at_utc": "2026-11-27T08:20:38.354793+00:00",
+      "checked_at_utc": "2026-11-29T20:27:24.120931+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "c9b69cf3f44e0d5c": {
       "job_id": "c9b69cf3f44e0d5c",
       "url": "https://job-boards.greenhouse.io/conviva/jobs/8030164003",
-      "checked_at_utc": "2026-11-27T08:20:38.408894+00:00",
+      "checked_at_utc": "2026-11-29T20:27:24.122246+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "d847e93214fa8876": {
       "job_id": "d847e93214fa8876",
       "url": "https://job-boards.greenhouse.io/cordance/jobs/5489236008",
-      "checked_at_utc": "2026-11-27T08:20:40.712249+00:00",
+      "checked_at_utc": "2026-11-29T20:27:26.487745+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "b5939df2a341f635": {
       "job_id": "b5939df2a341f635",
       "url": "https://job-boards.greenhouse.io/cordance/jobs/5482952008",
-      "checked_at_utc": "2026-11-27T08:20:40.778544+00:00",
+      "checked_at_utc": "2026-11-29T20:27:26.607680+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "2d94fd5a31e22299": {
       "job_id": "2d94fd5a31e22299",
       "url": "https://job-boards.greenhouse.io/cordance/jobs/5489210008",
-      "checked_at_utc": "2026-11-27T08:20:40.882590+00:00",
+      "checked_at_utc": "2026-11-29T20:27:26.636875+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "3d4ab945e62d6343": {
       "job_id": "3d4ab945e62d6343",
       "url": "https://job-boards.greenhouse.io/starrez/jobs/5181891008",
-      "checked_at_utc": "2026-11-27T08:20:48.595238+00:00",
+      "checked_at_utc": "2026-11-29T20:27:34.033075+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "8154a9b2affc3cfc": {
       "job_id": "8154a9b2affc3cfc",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271582007",
-      "checked_at_utc": "2026-11-27T08:20:49.117325+00:00",
+      "checked_at_utc": "2026-11-29T20:27:34.555098+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "44561b35d2b7511b": {
       "job_id": "44561b35d2b7511b",
       "url": "https://job-boards.greenhouse.io/sureify/jobs/5435996008",
-      "checked_at_utc": "2026-11-27T08:20:49.155689+00:00",
+      "checked_at_utc": "2026-11-29T20:27:34.706116+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "0d1a7f9600253a41": {
       "job_id": "0d1a7f9600253a41",
       "url": "https://job-boards.greenhouse.io/redwoodsoftware/jobs/4467058009",
-      "checked_at_utc": "2026-11-27T08:20:49.431561+00:00",
+      "checked_at_utc": "2026-11-29T20:27:34.929299+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "10fcc8f2f295e08a": {
       "job_id": "10fcc8f2f295e08a",
       "url": "https://jobs.lever.co/gohighlevel/13731bd7-f2e5-4017-a512-651edfc155c4",
-      "checked_at_utc": "2026-11-27T08:20:50.191726+00:00",
+      "checked_at_utc": "2026-11-29T20:27:36.354462+00:00",
       "status": "no_verification_detected",
       "reason": "application_form_visible"
     },
     "7654b514101b9e20": {
       "job_id": "7654b514101b9e20",
       "url": "https://job-boards.greenhouse.io/workatbackbase/jobs/8111586",
-      "checked_at_utc": "2026-11-27T08:20:51.095660+00:00",
+      "checked_at_utc": "2026-11-29T20:27:36.597256+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "e8b95ed37ef3fe10": {
       "job_id": "e8b95ed37ef3fe10",
       "url": "https://job-boards.greenhouse.io/workatbackbase/jobs/8124286",
-      "checked_at_utc": "2026-11-27T08:20:51.357536+00:00",
+      "checked_at_utc": "2026-11-29T20:27:36.870792+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "b772921a3d82c55f": {
       "job_id": "b772921a3d82c55f",
       "url": "https://job-boards.greenhouse.io/addepar1/jobs/8617386002",
-      "checked_at_utc": "2026-11-27T08:20:51.636442+00:00",
+      "checked_at_utc": "2026-11-29T20:27:37.102552+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "8b9fe5a6c7b1c41c": {
       "job_id": "8b9fe5a6c7b1c41c",
       "url": "https://job-boards.greenhouse.io/rhythmx-ai/jobs/5490376008",
-      "checked_at_utc": "2026-11-27T08:20:51.954178+00:00",
+      "checked_at_utc": "2026-11-29T20:27:37.479106+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "f31882a405a3fb9a": {
       "job_id": "f31882a405a3fb9a",
       "url": "https://job-boards.greenhouse.io/axicorpfinancialservicesptyltd/jobs/5303010007",
-      "checked_at_utc": "2026-11-27T08:20:52.882065+00:00",
+      "checked_at_utc": "2026-11-29T20:27:38.902537+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "7b8b6304c5ff5749": {
       "job_id": "7b8b6304c5ff5749",
       "url": "https://jobs.lever.co/pditechnologies/272e82ea-0b9b-4629-92f0-eaa2666f85ab",
-      "checked_at_utc": "2026-11-27T08:20:53.389612+00:00",
+      "checked_at_utc": "2026-11-29T20:27:39.483087+00:00",
       "status": "no_verification_detected",
       "reason": "application_form_visible"
     },
     "a9cafa949cbcec6e": {
       "job_id": "a9cafa949cbcec6e",
       "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8956084002",
-      "checked_at_utc": "2026-11-27T08:20:53.656725+00:00",
+      "checked_at_utc": "2026-11-29T20:27:39.520917+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "3921b7bba30fabcb": {
       "job_id": "3921b7bba30fabcb",
       "url": "https://job-boards.greenhouse.io/workatbackbase/jobs/8222493",
-      "checked_at_utc": "2026-11-27T08:20:53.998649+00:00",
+      "checked_at_utc": "2026-11-29T20:27:39.876309+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "f7df9c4b13d206ec": {
       "job_id": "f7df9c4b13d206ec",
       "url": "https://job-boards.greenhouse.io/workatbackbase/jobs/8305310",
-      "checked_at_utc": "2026-11-27T08:20:54.220235+00:00",
+      "checked_at_utc": "2026-11-29T20:27:41.050319+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "8ecc7a7db679da37": {
       "job_id": "8ecc7a7db679da37",
       "url": "https://job-boards.greenhouse.io/saucelabs/jobs/8303361",
-      "checked_at_utc": "2026-11-27T08:20:55.431204+00:00",
+      "checked_at_utc": "2026-11-29T20:27:41.411626+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "0aec9b2297819b7a": {
       "job_id": "0aec9b2297819b7a",
       "url": "https://job-boards.greenhouse.io/sonicwall/jobs/8406009",
-      "checked_at_utc": "2026-11-27T08:20:56.019534+00:00",
+      "checked_at_utc": "2026-11-29T20:27:42.250650+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "ce2fad8db67f4963": {
       "job_id": "ce2fad8db67f4963",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8319434",
-      "checked_at_utc": "2026-11-27T08:20:56.309300+00:00",
+      "checked_at_utc": "2026-11-29T20:27:42.265685+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "171d0d7b058014c3": {
       "job_id": "171d0d7b058014c3",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
-      "checked_at_utc": "2026-11-27T08:20:56.644057+00:00",
+      "checked_at_utc": "2026-11-29T20:27:43.249614+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "31571c5ddc343335": {
       "job_id": "31571c5ddc343335",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
-      "checked_at_utc": "2026-11-27T08:20:57.795647+00:00",
+      "checked_at_utc": "2026-11-29T20:27:43.554440+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "8fdb1184095ccddd": {
       "job_id": "8fdb1184095ccddd",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8213730",
-      "checked_at_utc": "2026-11-27T08:20:58.423074+00:00",
+      "checked_at_utc": "2026-11-29T20:27:44.893639+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "8a8c1033040e9460": {
       "job_id": "8a8c1033040e9460",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
-      "checked_at_utc": "2026-11-27T08:20:58.674185+00:00",
+      "checked_at_utc": "2026-11-29T20:27:44.961516+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "db2c4f28951073aa": {
       "job_id": "db2c4f28951073aa",
       "url": "https://jobs.lever.co/brillio-2/9626169a-09a2-4531-93b0-994737ad16ce",
-      "checked_at_utc": "2026-11-27T08:20:59.049647+00:00",
+      "checked_at_utc": "2026-11-29T20:27:45.442550+00:00",
       "status": "no_verification_detected",
       "reason": "application_form_visible"
     },
     "eea196cbdc56022f": {
       "job_id": "eea196cbdc56022f",
       "url": "https://job-boards.greenhouse.io/redwoodsoftware/jobs/4467205009",
-      "checked_at_utc": "2026-11-27T08:20:59.387406+00:00",
+      "checked_at_utc": "2026-11-29T20:27:45.907093+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "7dbcb0e2998997a6": {
       "job_id": "7dbcb0e2998997a6",
       "url": "https://job-boards.greenhouse.io/chainguard/jobs/4728275006",
-      "checked_at_utc": "2026-11-27T08:21:00.209386+00:00",
+      "checked_at_utc": "2026-11-29T20:27:46.090303+00:00",
       "status": "no_verification_detected",
       "reason": "application_form_visible"
     },
     "f2cbfbd61b3ebfa4": {
       "job_id": "f2cbfbd61b3ebfa4",
       "url": "https://job-boards.greenhouse.io/coherehealth/jobs/7983023003",
-      "checked_at_utc": "2026-11-27T08:21:00.875182+00:00",
+      "checked_at_utc": "2026-11-29T20:27:47.251173+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
@@ -1746,84 +1718,84 @@
     "a3c1d8ee5d33981f": {
       "job_id": "a3c1d8ee5d33981f",
       "url": "https://jobs.ashbyhq.com/uptimeai/29a206e1-146e-4348-8b73-3fe7f9fcdca2/application",
-      "checked_at_utc": "2026-11-27T08:20:40.944525+00:00",
+      "checked_at_utc": "2026-11-29T20:27:26.847019+00:00",
       "status": "no_verification_detected",
       "reason": "application_form_visible"
     },
     "ba32ccdc8fdcb41e": {
       "job_id": "ba32ccdc8fdcb41e",
       "url": "https://jobs.ashbyhq.com/uptimeai/2d5e4fe6-2cc0-4203-b534-071645cbc6f8/application",
-      "checked_at_utc": "2026-11-27T08:20:41.005478+00:00",
+      "checked_at_utc": "2026-11-29T20:27:27.122537+00:00",
       "status": "no_verification_detected",
       "reason": "application_form_visible"
     },
     "f90b1818b577488c": {
       "job_id": "f90b1818b577488c",
       "url": "https://job-boards.greenhouse.io/zenoti/jobs/7825552003",
-      "checked_at_utc": "2026-11-27T08:20:43.052554+00:00",
+      "checked_at_utc": "2026-11-29T20:27:28.913606+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "4e323ec70845fc75": {
       "job_id": "4e323ec70845fc75",
       "url": "https://jobs.lever.co/brillio-2/d9912bf2-59f5-4d15-84e5-ff6ad4ff6773",
-      "checked_at_utc": "2026-11-27T08:20:43.222864+00:00",
+      "checked_at_utc": "2026-11-29T20:27:29.082817+00:00",
       "status": "no_verification_detected",
       "reason": "application_form_visible"
     },
     "88d0d7742ff81af7": {
       "job_id": "88d0d7742ff81af7",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5306440007",
-      "checked_at_utc": "2026-11-27T08:20:43.237852+00:00",
+      "checked_at_utc": "2026-11-29T20:27:29.124071+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "6a967b7b043ed52e": {
       "job_id": "6a967b7b043ed52e",
       "url": "https://jobs.lever.co/brillio-2/e168008b-a47e-410a-9dad-a11a3d0170ee",
-      "checked_at_utc": "2026-11-27T08:20:43.311300+00:00",
+      "checked_at_utc": "2026-11-29T20:27:29.280563+00:00",
       "status": "no_verification_detected",
       "reason": "application_form_visible"
     },
     "f220e43bbc9666c5": {
       "job_id": "f220e43bbc9666c5",
       "url": "https://jobs.lever.co/brillio-2/c961e873-d567-4bec-8ff5-25addc2a86a5",
-      "checked_at_utc": "2026-11-27T08:20:43.357231+00:00",
+      "checked_at_utc": "2026-11-29T20:27:29.351758+00:00",
       "status": "no_verification_detected",
       "reason": "application_form_visible"
     },
     "bacf3f18523de182": {
       "job_id": "bacf3f18523de182",
       "url": "https://jobs.lever.co/lingarogroup/cf11c55e-1da8-4c8a-8918-e9e1a49f5042",
-      "checked_at_utc": "2026-11-27T08:20:45.199155+00:00",
+      "checked_at_utc": "2026-11-29T20:27:31.214832+00:00",
       "status": "no_verification_detected",
       "reason": "application_form_visible"
     },
     "5fa6d702ea04e58b": {
       "job_id": "5fa6d702ea04e58b",
       "url": "https://jobs.ashbyhq.com/sophos/0b9af89e-23ae-4e34-a206-8db40e2c10f4/application",
-      "checked_at_utc": "2026-11-27T08:20:45.870380+00:00",
+      "checked_at_utc": "2026-11-29T20:27:31.580198+00:00",
       "status": "no_verification_detected",
       "reason": "application_form_visible"
     },
     "e9dadea5f21cdbad": {
       "job_id": "e9dadea5f21cdbad",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5253925007",
-      "checked_at_utc": "2026-11-27T08:20:46.644094+00:00",
+      "checked_at_utc": "2026-11-29T20:27:32.322377+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "3fd8c819fc826dc0": {
       "job_id": "3fd8c819fc826dc0",
       "url": "https://job-boards.greenhouse.io/cordance/jobs/5493504008",
-      "checked_at_utc": "2026-11-27T08:20:46.691422+00:00",
+      "checked_at_utc": "2026-11-29T20:27:32.434217+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "8fc64b679450970a": {
       "job_id": "8fc64b679450970a",
       "url": "https://job-boards.greenhouse.io/sonicwall/jobs/8069620",
-      "checked_at_utc": "2026-11-27T08:21:04.622615+00:00",
+      "checked_at_utc": "2026-11-29T20:27:48.331754+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
@@ -1956,70 +1928,70 @@
     "132546c3fe1b9540": {
       "job_id": "132546c3fe1b9540",
       "url": "https://jobs.lever.co/brillio-2/f71a0306-cdba-490e-9588-d10effbef165",
-      "checked_at_utc": "2026-11-27T21:11:56.423498+00:00",
+      "checked_at_utc": "2026-11-29T20:27:50.812700+00:00",
       "status": "no_verification_detected",
       "reason": "application_form_visible"
     },
     "12506986753ac4af": {
       "job_id": "12506986753ac4af",
       "url": "https://jobs.lever.co/zeta/d7608271-a46f-4783-b5a9-05737398d320",
-      "checked_at_utc": "2026-11-27T21:11:56.424830+00:00",
+      "checked_at_utc": "2026-11-29T20:27:50.953457+00:00",
       "status": "no_verification_detected",
       "reason": "application_form_visible"
     },
     "65659ff1ed8033f7": {
       "job_id": "65659ff1ed8033f7",
       "url": "https://job-boards.greenhouse.io/workatbackbase/jobs/8395260",
-      "checked_at_utc": "2026-11-27T21:11:56.426912+00:00",
+      "checked_at_utc": "2026-11-29T20:27:51.075380+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "dd4897cf607517a6": {
       "job_id": "dd4897cf607517a6",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8406761",
-      "checked_at_utc": "2026-11-27T21:11:56.429984+00:00",
+      "checked_at_utc": "2026-11-29T20:27:52.467347+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "ca6031469e2d0fad": {
       "job_id": "ca6031469e2d0fad",
       "url": "https://job-boards.greenhouse.io/coherehealth/jobs/7693298003",
-      "checked_at_utc": "2026-11-27T21:11:56.430850+00:00",
+      "checked_at_utc": "2026-11-29T20:27:52.519521+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "59894c74255d5904": {
       "job_id": "59894c74255d5904",
       "url": "https://job-boards.greenhouse.io/zenoti/jobs/8004516003",
-      "checked_at_utc": "2026-11-27T21:11:59.036531+00:00",
+      "checked_at_utc": "2026-11-29T20:27:53.206677+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "0619dc3db593196a": {
       "job_id": "0619dc3db593196a",
       "url": "https://job-boards.greenhouse.io/zenoti/jobs/8004504003",
-      "checked_at_utc": "2026-11-27T21:11:59.219359+00:00",
+      "checked_at_utc": "2026-11-29T20:27:54.884354+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "9ef386a519c39e6d": {
       "job_id": "9ef386a519c39e6d",
       "url": "https://job-boards.greenhouse.io/zenoti/jobs/8004591003",
-      "checked_at_utc": "2026-11-27T21:11:59.292329+00:00",
+      "checked_at_utc": "2026-11-29T20:27:55.066655+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "f1c1c97a3a7ba862": {
       "job_id": "f1c1c97a3a7ba862",
       "url": "https://job-boards.greenhouse.io/zenoti/jobs/7806709003",
-      "checked_at_utc": "2026-11-27T21:11:59.731703+00:00",
+      "checked_at_utc": "2026-11-29T20:27:55.668232+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
     "3c32c919beeddd3b": {
       "job_id": "3c32c919beeddd3b",
       "url": "https://job-boards.greenhouse.io/zenoti/jobs/7729931003",
-      "checked_at_utc": "2026-11-27T21:12:01.215267+00:00",
+      "checked_at_utc": "2026-11-29T20:27:56.099630+00:00",
       "status": "verification_detected",
       "reason": "visible_challenge"
     },
