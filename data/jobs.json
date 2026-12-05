@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-05T14:21:47.890177+00:00",
-  "count": 569,
+  "generated_at_utc": "2026-12-05T22:19:19.463173+00:00",
+  "count": 567,
   "jobs": [
     {
       "id": "0952c0f3b1e1d1bf",
@@ -9841,31 +9841,6 @@
       "experience_label": "2-3 years"
     },
     {
-      "id": "ba993ea5c1c14bfd",
-      "title": "Senior Developer -  Flutter",
-      "company": "Bosch Group",
-      "location": "coimbatore |  | India",
-      "source": "smartrecruiters",
-      "category": "Software Engineering",
-      "published": "2026-11-27T05:01:41.807000+00:00",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163961828",
-      "listing_url": "",
-      "direct_apply": true,
-      "auto_apply_supported": false,
-      "discovered_via": [],
-      "source_listings": {},
-      "resolution": "",
-      "skills": [
-        "android",
-        "ios",
-        "azure",
-        "github actions"
-      ],
-      "experience_min": 13,
-      "experience_max": 18,
-      "experience_label": "13-18 years"
-    },
-    {
       "id": "024f7c6f70e626bc",
       "title": "Senior Product Manager",
       "company": "workatbackbase",
@@ -15491,33 +15466,6 @@
       "experience_min": null,
       "experience_max": null,
       "experience_label": "Not specified"
-    },
-    {
-      "id": "5fd22e0df2c77e8e",
-      "title": "Software Engineer",
-      "company": "Eurofins",
-      "location": "Bengaluru | KA | India",
-      "source": "smartrecruiters",
-      "category": "Software Engineering",
-      "published": "2026-11-05T14:21:50.637000+00:00",
-      "url": "https://jobs.smartrecruiters.com/Eurofins/744000159878404",
-      "listing_url": "",
-      "direct_apply": true,
-      "auto_apply_supported": false,
-      "discovered_via": [],
-      "source_listings": {},
-      "resolution": "",
-      "skills": [
-        ".net",
-        "c#",
-        "javascript",
-        "typescript",
-        "angular",
-        "sql"
-      ],
-      "experience_min": 1,
-      "experience_max": 4,
-      "experience_label": "1-4 years"
     }
   ]
 }
